@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classmates</title>
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<style>
+    @font-face {
+    font-family: "sloop-script";
+    src: url("font/Sloop-ScriptThree.ttf");
+    }
+
+    body {
+        font-family: Futura, Arial, sans-serif;
+        background: #e6f0ff;
+        margin: 0px;
+        text-align: center;
+    }
+
+    header {
+        background: #3364ae;
+        padding: 12px;
+        color: white;
+    }
+
+    .class_name {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0px 12px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .content-wrapper {
+        padding: 20px;
+    }
+
+    .container {
+        background: white;
+        width: 550px;
+        margin: 40px auto;
+        padding: 25px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        color: #3364ae;
+        font-size: 28px;
+        font-family: sloop-script;
+
+    }
+
+    h3 {
+        color: #4d71a7;
+        font-size: 18px;
+    }
+
+    input {
+        width: 250px;
+        padding: 6px;
+        margin: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-family: Futura, Arial;
+        font-size: 14px;
+    }
+
+    button {
+        margin-top: 10px;
+        padding: 8px 15px;
+        width: 160px;
+        border: none;
+        border-radius: 5px;
+        background: #3364ae;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    button:hover {
+        background: #274f86;
+    }
+
+    #display {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .class_name {
+        font-family: sloop-script;
+        font-size: 40px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="class_name">10 Emerald</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Classmates</a></li>
+            <li><a href="attendance.html">Attendance Tracker</a></li>
+            <li><a href="photos.html">Gallery</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="content-wrapper">
+<div class="container">
+
+    <h1>Grade 10 Emerald Class System</h1>
+    <h3>Fill out the blanks, then click Add Classmate.</h3>
+
+    Name<br>
+    <input type="text" id="name"><br>
+
+    Section<br>
+    <input type="text" id="section"><br>
+
+    Favorite Subject<br>
+    <input type="text" id="subject"><br>
+
+    <button py-click="add_classmate">Add Classmate</button>
+    <button py-click="show_list">Show List</button>
+
+    <h3>Classmate List</h3>
+    <div id="display"></div>
+
+</div>
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>

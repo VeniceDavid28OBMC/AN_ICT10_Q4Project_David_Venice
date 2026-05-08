@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        
+        @font-face {
+        font-family: "sloop-script";
+        src: url("font/Sloop-ScriptThree.ttf");
+        }
+
+        body {
+            font-family: Futura;
+            background: #e6f0ff;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #3364ae;
+            padding: 12px;
+            color: white;
+        }
+
+        .class_name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .content-wrapper {
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            width: 780px;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #3364ae;
+            font-size: 28px;
+            font-family: sloop-script;
+        }
+
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #4d71a7;
+        }
+
+        select, input {
+            width: 220px;
+            padding: 6px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-family: Futura, Arial;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px 15px;
+            width: 160px;
+            border: none;
+            border-radius: 5px;
+            background: #3364ae;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #274f86;
+        }
+
+        #output {
+            margin-top: 20px;
+        }
+
+    .class_name {
+        font-family: sloop-script;
+        font-size: 40px;
+    }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="class_name">10 - Emerald</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Classmates</a></li>
+            <li><a href="attendance.html">Attendance Tracker</a></li>
+            <li><a href="photos.html">Gallery</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="content-wrapper">
+    <div class="container">
+
+        <h1>Attendance Tracker</h1>
+
+        <label for="day">Select School Day</label>
+        <select id="day">
+            <option value="Monday">Monday</option>
+            <option value="Tuesday">Tuesday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Thursday">Thursday</option>
+            <option value="Friday">Friday</option>
+        </select>
+
+        <label for="absences">Absence Count</label>
+        <input type="number" id="absences" placeholder="0">
+
+        <button py-click="add_data">Submit Data</button>
+
+        <hr>
+
+        <div id="output"></div>
+
+    </div>
+</div>
+
+<script type="py" src="attendance.py" config='{"packages":["numpy", "matplotlib"]}'></script>
+
+</body>
+</html>

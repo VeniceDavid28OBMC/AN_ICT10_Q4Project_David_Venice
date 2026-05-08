@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class Photos</title>
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<style>
+
+    @font-face {
+    font-family: "sloop-script";
+    src: url("font/Sloop-ScriptThree.ttf");
+    }
+
+    body {
+        font-family: Futura, Arial, sans-serif;
+        background: #e6f0ff;
+        margin: 0px;
+        text-align: center;
+    }
+
+    header {
+        background: #3364ae;
+        padding: 12px;
+        color: white;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0px 12px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .class_name {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .content-wrapper {
+        padding: 20px;
+    }
+
+    .container {
+        background: white;
+        width: 650px;
+        margin: 40px auto;
+        padding: 25px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        color: #3364ae;
+        font-size: 28px;
+        font-family: sloop-script;
+
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .card {
+        border: 1px solid #ccc;
+        padding: 8px;
+        border-radius: 6px;
+        width: 400px;
+        background: white;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .class_name {
+        font-family: sloop-script;
+        font-size: 40px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="class_name">10 - Emerald</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Classmates</a></li>
+            <li><a href="attendance.html">Attendance Tracker</a></li>
+            <li><a href="photos.html">Gallery</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="content-wrapper">
+<div class="container">
+
+    <h1>Class Photo Gallery</h1>
+
+    <div id="gallery" class="gallery"></div>
+
+</div>
+</div>
+
+<py-script src="photos.py"></py-script>
+
+</body>
+</html>
